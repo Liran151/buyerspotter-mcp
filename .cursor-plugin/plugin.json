@@ -1,0 +1,10 @@
+{
+  "name": "buyerspotter",
+  "displayName": "BuyerSpotter",
+  "version": "1.0.0",
+  "description": "Social listening for buyer intent: see the people on Reddit, Facebook groups, X and LinkedIn asking for what you sell, and draft replies you send yourself.",
+  "author": { "name": "Liran Blumenberg", "email": "support@multiplegroupposter.com" },
+  "license": "MIT",
+  "keywords": ["social listening","lead generation","buyer intent","reddit","sales","mcp"],
+  "logo": "assets/logo.svg"
+}
